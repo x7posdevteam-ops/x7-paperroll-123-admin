@@ -1,0 +1,161 @@
+.pd-mainContainer {
+  display: flex;
+  width: 100%;
+  /* height: 100%; */
+  height: calc(100vh - 250px);
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 8px;
+}
+.pd-container {
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+  background-color: #f1ece4;
+  align-items: center;
+}
+.pd-header {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  justify-self: center;
+  margin: 8px;
+  font-weight: 500;
+}
+.pd-detailImageContainer {
+  width: 220px;
+  height: 220px;
+  border-radius: 16px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #eee;
+}
+
+.pd-detailSmallImageContainer {
+  width: 160px;
+  height: 160px;
+  border-radius: 16px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin: 0 auto;
+  border: 1px solid #eee;
+}
+
+.pd-detailRowContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  justify-content: center;
+  /* justify-content: flex-start; */
+}
+
+.pd-detailColumnContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  justify-content: center;
+}
+
+.pd-detailDataContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+}
+.pd-detailFieldContainer {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  align-items: stretch;
+  justify-content: space-between;
+  /* align-self: center; */
+}
+.pd-image {
+  width: 90%;
+  height: 90%;
+  border-radius: 16px;
+}
+.pd-smallImage {
+  width: 65%;
+  height: 65%;
+  border-radius: 16px;
+}
+.pd-imagePlaceholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.pd-imagePlaceholderText {
+  color: '#999';
+  font-size: 14px;
+  margin-top: 8px;
+}
+/* .name {
+  font-size: 22px;
+  color: '#333';
+  margin-bottom: 8px;
+  text-align: center;
+}
+.description {
+  font-size: 16px;
+  color: '#666';
+  margin-bottom: 8px;
+  text-align: center;
+}
+.price {
+  font-size: 20px;
+  color: #d51f2c;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.category {
+  font-size: 15px;
+  color: '#444';
+  margin-bottom: 6px;
+  text-align: center;
+}
+.categoryHidden {
+  display: 'none';
+}
+.stock {
+  font-size: 15px;
+  color: '#444';
+  margin-bottom: 6px;
+  text-align: center;
+}
+.meta {
+  font-size: 13px;
+  color: '#888';
+  margin-bottom: 2px;
+  text-align: center;
+} */
+.pd-editButton {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #d51f2c;
+  border-radius: 8px;
+  padding: 8px 24px;
+  margin-top: 4px;
+  align-self: center;
+  border: none;
+}
+.pd-editButtonText {
+  color: #fff;
+  font-size: 16px;
+  margin-left: 10px;
+}
+.loaderContainer {
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  background-color: #f1ece4;
+  padding: 24px;
+}
+

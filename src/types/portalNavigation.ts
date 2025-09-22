@@ -1,0 +1,31 @@
+import type { CartItemStatusType } from '../constants/cartItemStatus.enum';
+import type { InvoiceItemStatusType } from '../constants/invoiceItemStatus.enum';
+import type { OrderItemStatusType } from '../constants/orderItemStatus.enum';
+export type PortalStackParamList = {
+  PortalTabs: undefined;
+  PortalMain: undefined;
+  Products: undefined;
+  ProductsList: undefined;
+  ProductDetail: { product: number };
+  ProductAdd: undefined;
+  ProductEdit: { product: number };
+  ProductInvoicesStats: { productId: number };
+  ProductOrdersStats: { productId: number };
+  ProductCartsStats: { productId: number };
+  ProductInvoiceItemsList: { productId: number; status: InvoiceItemStatusType | 'ALL' };
+  ProductOrderItemsList: { productId: number; status: OrderItemStatusType | 'ALL' };
+  ProductCartItemsList: { productId: number; status: CartItemStatusType | 'ALL' };
+  Carts: undefined;
+  CartDetail: { cartId: number; fromEdit?: boolean };
+  CartEdit: { cartId: number };
+  CartsList: { status?: string };
+  Orders: undefined;
+  OrderDetail: { orderId: number; fromEdit?: boolean };
+  OrderEdit: { orderId: number };
+  OrdersList: { status?: string };
+  Invoices: undefined;
+  InvoiceDetail: { invoiceId: number; fromEdit?: boolean };
+  InvoiceEdit: { invoiceId: number };
+  InvoicesList: { status?: string };
+
+};

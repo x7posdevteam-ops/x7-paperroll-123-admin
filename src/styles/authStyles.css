@@ -1,0 +1,132 @@
+/* import { Dimensions, Platform, StyleSheet } from "react-native";
+import { FontFamily } from "../constants/fonts";
+
+const screenWidth = Dimensions.get('window').width;
+const INPUT_WIDTH = Platform.OS === 'web'
+  ? '100%'
+  : Math.min(350; screenWidth * 0.7); */
+
+.authContainer {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--auth-background);
+  font-family: var(--font-poppins-regular);
+  overflow: hidden;
+}
+.authLogoImage {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 16px;
+}
+.authLogo {
+  font-size: var(--font-size-5xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 24px;
+  color: var(--logo-color);
+}
+.authTitle {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+  margin-bottom: 16px;
+  color: var(--title-color);
+}
+.authSubtitle {
+  font-size: var(--font-size-xl);
+  margin-bottom: 16px;
+  text-align: center;
+  color: var(--subTitle);
+  font-weight: var(--font-weight-medium);
+}
+.authTabSubtitle {
+  font-size: var(--font-size-lg);
+  margin-bottom: 16px;
+  text-align: center;
+  color: var(--subTitle);
+  font-weight: var(--font-weight-medium);
+  font-style: italic;
+}
+.authInput {
+  width: 250px;
+  max-width: 250px;
+  min-width: 150px;
+  height: 40px;
+  border-color: var(--input-border-color);
+  border-width: 1px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  padding: 0 12px;
+  background-color: var(--input-background);
+  font-size: var(--font-size-lg);
+  font-family: var(--font-poppins-regular);
+}
+.authError { 
+  font-size: var(--font-size-md);
+  font-style: var(--font-style-italic);
+  color: var(--error); 
+  margin-bottom: 16px; text-align: center; 
+}
+.authSuccess { 
+  color: var(--success); 
+  text-align: center; 
+  margin-bottom: 16px; 
+}
+.authButton {
+  width: 250px;
+  font-family: var(--font-poppins-regular);
+  background-color: var(--button-background);
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+.authButtonText {
+  color: var(--button-text);
+  font-size: 16px;
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+}
+.authLink {
+  font-family: var(--font-poppins-regular);
+  background-color: var(--auth-background);
+  color: var(--link-text);
+  align-items: center; 
+  padding: 0 4px;
+  border: none
+}
+.authLinkText {
+  text-decoration-line: underline;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-light);
+  cursor: pointer;
+}
+.authTabContent {
+  width: 90%;
+  align-self: center;
+  justify-content: flex-start;
+  padding: 16px 0;
+}
+.authLoader {
+  width: 32px;
+  height: 32px;
+  border: 4px solid var(--activity-indicator);
+  border-top: 4px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+

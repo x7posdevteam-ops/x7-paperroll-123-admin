@@ -1,0 +1,45 @@
+/* styles/topBar.css */
+.topBar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: var(--top-bar-height);
+  background: #d51f2c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px 0 12px;
+  z-index: 101;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.topBarLeft .screenTitle {
+  color: #fff;
+  font-size: 20px;
+  /* font-family: 'Poppins', sans-serif; */
+  font-weight: var(--font-weight-medium);
+}
+
+.topBarRight {
+  display: flex;
+  /* align-items: center; */
+  flex-direction: row;
+  gap: 8px;
+  font-family: var(--font-poppins);
+  background-color: var(--menu-button-background);
+}
+
+.screenTitle {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  color: var(--screen-title-color);
+}
+
+.backArrowButton {
+  background: none;
+  border: none;
+  margin-right: 10px;
+  cursor: pointer;
+  padding: 0;
+}

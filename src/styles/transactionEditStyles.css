@@ -1,0 +1,468 @@
+  /* Main container for the ScrollView */
+.te-mainContainer {
+  display: inline-flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 8px;
+}
+.te-mainContainer {
+  display: inline-flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 8px;
+}
+.te-table {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #f1ece4;
+  max-height: calc(100vh - 250px);
+  overflow-y: auto;
+}
+.te-dataRows {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #f1ece4;
+  max-height: calc(100vh - 250px);
+  overflow-y: auto;
+}
+
+.te-detailSmallImageContainer {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  align-self: center;
+  align-content: center;
+  align-items: center;
+  justify-content: center;
+  /* overflow: hidden; */
+  border-width: 1px;
+  border-color: '#eee';
+}
+.te-image {
+  object-fit: cover;
+  width: 70px;
+  height: 70px;
+  margin: 4px;
+  border-radius: 16px;
+}
+.te-headerRow {
+  display: flex;
+  flex-direction: row;
+  background-color: #fff;
+  padding: 2px 0;
+  border-bottom: 1px solid #ccc;
+}
+.te-headerCell {
+  font-weight: bold;
+  font-size: 16px;
+  text-align: center;
+  padding: 8px 0;
+}
+.te-dataCell {
+  font-size: 15px;
+  text-align: center;
+}
+.te-dataRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  padding: 8px 0;
+  border: 1px solid #fff;
+  cursor: pointer;
+}
+.scrollContainer {
+    display: flex;
+    background-color: "#f1ece4";
+}
+.scrollContentContainer {
+    padding: 8px;
+    align-items: center;
+    width: 100%;
+    min-height: 100%;
+}
+
+  /* Button container for action buttons */
+.actionButtonsContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 10px;
+  margin: 0 8px 16px 0 ;
+  position: absolute;
+  right: 100px;
+  bottom: 110px;
+  z-index: 100;
+}
+
+/* Action buttons */
+.cancelButton {
+  background: none;
+  border-width: 2px;
+  border-color: #d51f2c;
+  padding: 8px 16px;
+  border-radius: 6px;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.saveButton {
+  background-color: #d51f2c;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.saveButtonDisabled {
+  opacity: 0.6;
+}
+.buttonText {
+  color: white;
+  font-weight: bold;
+}
+.buttonTextSecondary {
+  color: #d51f2c;
+  font-weight: bold;
+}
+
+  /* Compact buttons (icon only) */
+.compactCancelButton {
+  background: none;
+  border-width: 2px;
+  border-color: #d51f2c;
+  padding: 12px;
+  /* border-radius: 6px; */
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.compactSaveButton {
+  background-color: #d51f2c;
+  padding: 12px;
+  border: none;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.te-compactDataRows {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #f1ece4;
+  max-height: calc(100vh - 350px);
+  overflow-y: auto;
+}
+.te-dataRows {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #f1ece4;
+  max-height: calc(100vh - 350px);
+  overflow-y: auto;
+  margin-bottom: 60px;
+}
+  /* Input fields */
+.inputField {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px 0;
+  margin-left: 10px;
+  min-width: 150px;
+  background-color: white;
+}
+
+/* Selector/Picker container (improved for mobile) */
+.pickerContainer {
+  border: 2px solid #d51f2c;
+  border-radius: 8px;
+  margin-left: 0; 
+  min-width: 150px;
+  max-width: 200px;
+  color: var(--title-color);
+  background-color: var(--screen-title-color);
+  width: 100%; 
+  height: 50px; 
+  justify-content: center;
+  overflow: hidden; 
+  padding: 0;
+  align-items: center; 
+  align-self: center; 
+  position: relative;
+  display: flex;
+  flex-direction: row;
+}
+.picker {
+  height: fit-content;
+  width: fit-content;
+  padding: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--title-color);
+  background-color: var(--screen-title-color);
+  border: 2px solid #d51f2c;
+  border-radius: 8px;
+  margin-top: 0;
+  margin-left: 0;
+  text-align: center;
+  display: flex;
+  align-items: center;
+}
+
+/* Picker in table (large screens) */
+.tablePickerContainer {
+  border: 2px solid #d51f2c;
+  border-radius: 8px;
+  background-color: var(--screen-title-color);
+  font-weight: 600;
+  color: var(--title-color);
+  width: 100%;
+  max-width: 150px; 
+  min-width: 120px; 
+  text-align: center;
+  height: 40px;
+  overflow: hidden; 
+  padding: 0;
+}
+.tablePicker {
+  height: 40px;
+  width: fit-content;
+  font-weight: 600;
+  color: var(--title-color);
+  background-color: var(--screen-title-color);
+  padding: 8px;
+  color: var(--title-color);
+  justify-content: center;
+  margin-top: 0;
+  margin-left: 0;
+}
+.tableQuantityInput {
+  border-width: 1px;
+  border-color: #ddd;
+  border-radius: 4px;
+  padding: 8px 0;
+  text-align: center;
+  background-color: white;
+  width: 80px;
+  max-width: 80px;
+  font-family: POPPINS_REGULAR;
+  font-size: 14px;
+}
+
+/* Container styles for centering within table cells */
+.tableCellContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Input to specify quantity in items */
+.quantityInput {
+  border-width: 1px;
+  border-color: #ddd;
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin-left: 5px;
+  min-width: 60px;
+  text-align: center;
+  background-color: white;
+  font-family: POPPINS_REGULAR;
+  font-size: 14px;
+}
+
+/* Item editable container */
+.editableItem {
+  background-color: #f8f9faff;
+}
+
+/* Calculated total container */
+.totalContainer {
+  display: flex;
+  margin-top: 4px;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 15px;
+  border-radius: 8px;
+  position: absolute;
+  bottom: 130px;
+}
+.totalText {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+.totalAmount {
+  font-weight: bold;
+  color: #d51f2c;
+}
+
+/* Status container (better for mobile) */
+.statusContainer {
+  display: flex;
+  flex-direction: row; 
+  align-items: flex-start;
+  justify-content: center;
+  /* margin-bottom: 20px; */
+  padding: 0 16px;
+  gap: 8px;
+  width: 100%;
+}
+.statusLabel {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 4px;
+  text-align: center;
+  align-self: center;
+}
+
+/* Table row for better distribution */
+.tableRow {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 8px;
+  border-bottom-width: 1px;
+  border-bottom-color: #eee;
+}
+
+/* Button text styles */
+.cancelButtonText {
+  color: #d51f2c;
+  font-weight: bold;
+  margin-left: 8px;
+}
+.saveButtonText {
+  color: white;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+/* Items section */
+.itemsTitle {
+  margin-bottom: 10px;
+}
+
+/* Compact view specific styles */
+.compactQuantityInputInline {
+  border-width: 1px;
+  border-color: #ddd;
+  border-radius: 4px;
+  padding: 4px 8px;
+  text-align: center;
+  background-color: white;
+  width: 80px;
+  margin-left: 5px;
+  font-family: POPPINS_REGULAR;
+  font-size: 14px;
+}
+
+.compactPickerContainer {
+  border: 2px solid #d51f2c;
+  border-radius: 6px;
+  color: var(--title-color);
+  font-weight: 600;
+  background-color: var(--screen-title-color);
+  margin: 4px 0 0 0;
+  min-width: 120px;
+  max-width: 200px;
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  align-items: center; 
+  height: 40px;
+}
+
+.compactPickerStyle {
+  height: 40px; 
+  font-size: 14px; 
+  color: '#333';
+  background-color: 'transparent';
+  margin-top: 0;
+  margin-left: 0;
+}
+
+/* Table view specific styles */
+.tableHeaderRow {
+  justify-content: 'space-between',
+}
+
+.tableDataRow {
+  justify-content: 'space-between',
+}
+
+.tableCellFlex {
+  display: flex;
+  text-align: 'center' as const,
+}
+
+/* Specific column styles for better responsive layout */
+.tableCellItemNo {
+  flex: 0.7;
+  text-align: center;
+  align-self: center;
+  min-width: 60px;
+}
+
+.tableCellProduct {
+  flex: 2;
+  text-align: center;
+  align-self: center;
+  min-width: 100px;
+}
+
+.tableCellQuantity {
+  flex: 0.8;
+  text-align: center;
+  min-width: 80px;
+}
+
+.tableCellPrice {
+  display: flex;
+  text-align: center;
+  align-self: center;
+  min-width: 80px;
+}
+
+.tableCellSubtotal {
+  display: flex;
+  text-align: center;
+  align-self: center;
+  min-width: 90px;
+}
+
+.tableCellStatus {
+  flex: 1.5;
+  text-align: center;
+  min-width: 120px;
+}
+
+.tableCellCenter {
+  display: flex;
+  align-items: center;
+  align-self: center;
+}
+
+.tableCellCenterStatus {
+  align-items: center;
+  align-self: center;
+  align-content: center;
+  padding: 4px 8px;
+  min-width: 200px;
+}
+
+

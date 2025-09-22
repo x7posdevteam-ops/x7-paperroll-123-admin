@@ -1,0 +1,154 @@
+.tl-mainContainer {
+  display: inline-flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 8px;
+}
+.tl-container {
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+  background-color: var(--admin-background);
+  align-items: center;
+  width: 100%;
+}
+.tl-totalsContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.tl-totalsText {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+.tl-totalsNumber {
+  font-weight: bold;
+  color: #d51f2c;
+}
+.tl-emptyText { 
+  text-align: center; 
+  margin-top: 32px; 
+  color: #888; 
+}
+.tl-compactDataRows {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #f1ece4;
+  max-height: calc(100vh - 250px);
+  overflow-y: auto;
+  margin-bottom: 60px;
+}
+.tl-compactItem {
+  border-bottom: 1px solid #eee;
+  padding: 4px;
+  margin: 8px;
+  background-color: #fff;
+  box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+}
+.tl-compactRow {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 4px;
+  justify-content: flex-start;
+  background-color: #f1ece4;
+  border-radius: 15px;
+}
+.tl-compactField {
+  display: flex;
+  padding: 0 4px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  min-width: 200px;
+}
+.tl-compactLabel {
+  font-weight: bold;
+  margin-right: 4px;
+  font-size: 15px;
+}
+.tl-compactValue {
+  font-size: 15px;
+}
+.tl-table {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #f1ece4;
+  max-height: calc(100vh - 180px);
+  overflow-y: auto;
+  margin-bottom: 60px;
+}
+.tl-dataRows {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #f1ece4;
+  max-height: calc(100vh - 180px);
+  overflow-y: auto;
+  margin-bottom: 60px;
+}
+.tl-headerRow {
+  display: flex;
+  flex-direction: row;
+  background-color: #fff;
+  padding: 2px 0;
+  border-bottom: 1px solid #ccc;
+}
+.tl-headerCell {
+  font-weight: bold;
+  font-size: 16px;
+  text-align: center;
+  padding: 8px 0;
+}
+.tl-dataCell {
+  font-size: 15px;
+  text-align: center;
+}
+.tl-dataRow {
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0;
+  border: 1px solid #fff;
+  cursor: pointer;
+}
+
+/* Specific column width styles for table headers and cells */
+.tl-columnId {
+  min-width: 60px;
+}
+
+.tl-columnMerchant {
+  min-width: 120px;
+}
+
+.tl-columnUser {
+  min-width: 180px;
+}
+
+.tl-columnTotal {
+  min-width: 100px;
+}
+
+.tl-columnStatus {
+  min-width: 120px;
+}
+
+.tl-columnItems {
+  min-width: 80px;
+}
+.tl-dataCell-min60 { min-width: 60px; }
+.tl-dataCell-min120 { min-width: 120px; }
+.tl-dataCell-min180 { min-width: 180px; }
+.tl-dataCell-min100 { min-width: 100px; }
+.tl-dataCell-min80 { min-width: 80px; }
+

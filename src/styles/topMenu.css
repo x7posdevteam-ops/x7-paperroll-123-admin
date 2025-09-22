@@ -1,0 +1,54 @@
+.topMenuContainer { 
+justify-content: center; 
+align-items: center;
+/* margin-right: 16px; */
+}
+.topMenuButton {
+  border: none;
+  color: var(--screen-title-color);  
+  background-color: var(--menu-button-background);
+  cursor: pointer;
+  padding: 0 4px;
+}
+.topMenuText {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  color: var(--screen-title-color);
+}
+.topMenuOverlay { 
+flex: 1; 
+background-color: rgba(0,0,0,0.2); 
+justify-content: flex-start; 
+align-items: flex-end; 
+}
+.topMenuModal { 
+display: flex;
+flex-direction: column;
+background-color: #fff; 
+border-radius: 8px; 
+padding: 16px; 
+margin-top: 60px; 
+margin-right: 16px; 
+min-width: 180px; 
+}
+.topMenuMobile { 
+position: absolute; 
+top: 0; 
+right: 0; 
+}
+.topMenuWeb { 
+position: absolute; 
+top: 0; 
+right: 0; 
+}
+.topMenuTitle { 
+font-weight: bold; 
+margin-bottom: 8px; 
+font-size: 16px; 
+}
+.topMenuItem { 
+background-color: var(--color-text-primary);
+border: none;
+text-align: left;
+padding: 8px; 
+}

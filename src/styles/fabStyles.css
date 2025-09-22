@@ -1,0 +1,35 @@
+
+.fabContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: absolute;
+  right: calc(10% - 28px);
+  bottom: 130px;
+  z-index: 100;
+}
+.fabButton {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #d51f2c;
+  border-radius: 28px;
+  padding: 12px 20px;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+.fabIconOnly {
+  padding: 12px 12px;
+  border-radius: 28px;
+  background-color: #d51f2c;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+.fabText {
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  margin-left: 4px;
+}

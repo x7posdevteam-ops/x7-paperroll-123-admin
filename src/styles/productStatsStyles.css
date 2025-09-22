@@ -1,0 +1,183 @@
+/* // import { Dimensions, Platform, StyleSheet } from "react-native";
+// import { colors } from "./authColors";
+import { StyleSheet } from "react-native";
+
+// const screenWidth = Dimensions.get('window').width;
+// const INPUT_WIDTH = Platform.OS === 'web'
+//   ? '100%'
+//   : Math.min(350, screenWidth * 0.7);
+
+export const productStatsStyles = StyleSheet.create({ */
+/* Main Container for All Stats for Stats & graphics (Invoices, Orders, Carts) */
+  .ps-mainContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* justify-content: center; */
+    width: 100%;
+    /* flex-wrap: wrap; */
+    max-height: calc(100vh - 420px);
+    overflow-x: auto;
+    align-content: flex-start;
+    /* padding: 0 16px; */
+    margin-top: 16px,
+  }
+  /* Container for Stats */
+  .ps-statsContainer {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    justify-content: space-between;
+    margin: 4px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #ccc;
+    border-radius: 8px;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.1);
+    background-color: #fff;    
+  }
+  .ps-statsTitle {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .ps-itemsStatsContainer {
+    display: flex ;
+    justify-content: space-evenly;
+    align-items: center;
+
+  }
+  .ps-statsTable {
+    justify-content: space-evenly;
+    align-items: center;
+  }
+  .ps-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    /* background-color: #f1ece4; */
+    background-color: #fff;    
+    border-radius: 10px;
+
+  }
+  .loaderContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1ece4;
+    padding: 24px;
+  }
+  .ps-cellsHeader {
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .ps-cellsValue {
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .ps-graphContainer {
+    /* display: flex;
+    flex-direction: column;
+    background-color: #f1ece4;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+    margin-bottom: 40px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #fff;
+    border-radius: 8px;
+    padding: 4px;
+    box-shadow: 6px 6px 6px rgba(0, 0, 0, 0.1);
+  }
+  .ps-graphTitle {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .ps-graphInfoContainer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+  }
+  .ps-graphBarContainer {
+    /* flex-direction: row;
+    align-items: flex-end;
+    justify-content: center;
+    margin-top: 40px; */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    height: 60px;
+    border-top: none;
+    border-right: none;
+    border-left: var(--sub-title-color);
+    border-bottom: var(--sub-title-color);
+    border-left-style: solid;
+    border-bottom-style: solid;
+    border-left-width: 1px;
+    border-bottom-width: 1px;
+  }
+  .ps-graphDataContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 2px;
+    /* flex: 1; */
+  }
+  .ps-graphDownContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0 2px;
+    flex: 1;
+  }
+  .ps-graphLabelsContainer {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    justify-items: center;
+    flex-direction: row;
+    align-items: center;
+    margin: 0 4px 8px 0;
+    padding: 0 4px 0 8px;
+  }
+  .ps-graphValuesContainer {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    justify-items: center;
+    flex-direction: row;
+    align-items: center;
+    margin: 0 4px;
+    padding: 0 4px 0 8px;
+  }
+  .ps-graphBar {
+    border-radius: 6px;
+    margin-bottom: 4px;
+  }
+  .ps-graphLabel {
+    font-weight: 500;
+    text-align: center;
+    margin-top: 2px;
+  }
+  .ps-graphValue {
+    font-weight: 500;
+    color: '#333';
+    margin-top: 2px;
+  }

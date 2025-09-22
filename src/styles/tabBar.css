@@ -1,0 +1,73 @@
+/* styles/tabBar.css */
+.tabBar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  height: var(--tab-bar-height);
+  background: #fff;
+  background-color: #d51f2c;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 100;
+}
+
+.tabBarItem {
+  background: none;
+  border: none;
+  outline: none;
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--auth-background);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.tabBarItem {
+  background: none;
+  border: none;
+  outline: none;
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--auth-background);
+  font-family: var(--font-poppins-regular);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-regular);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.tabBarItem.active {
+  color: var(--button-text);
+  font-weight: var(--font-weight-medium);
+  font-weight: bold;
+}
+
+.tabBarIcon {
+  font-size: 20px;
+}
+
+.tabBarLabel {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .tabBarLabel {
+    display: none;
+  }
+}
+
+.tabBarLabel {
+  font-size: var(--font-size-sm);
+}

@@ -1,0 +1,80 @@
+  .optionMenuContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 16px;
+    background-color: #f1ece4;
+  }
+  .menuTitle {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    text-align: center;
+    color: #d51f2c;
+  }
+  .menuButtonContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    margin-top: 24px;
+  }
+  .menuMainContainer {
+    flex: 1;
+    padding: 16px;
+    background-color: #f1ece4;
+    align-items: center;
+    width: 100%;
+  }
+  /* .menuButtonContainer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+    justify-content: space-around;
+    align-content: flex-start;
+    align-items: center;
+    background-color: #f1ece4;
+    max-height: 200px;
+    overflow-y: auto;
+  } */
+  .menuOptionTitle {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+  .menuOptionButton {
+    background-color: #fff;
+    padding: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    border-radius: 12px;
+    border: 1px solid #d51f2c;
+    margin: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: width 0.2s, height 0.2s;
+  }
+  .menuOptionButton.sizeSmall {
+    width: 100px;
+    height: 100px;
+  }
+  .menuOptionButton.sizeMedium {
+    width: 140px;
+    height: 140px;
+  }
+  .menuOptionButton.sizeLarge {
+    width: 180px;
+    height: 180px;
+  }
+  .menuButtonText {
+    text-align: center;
+    font-size: 14px;
+    color: #d51f2c;
+  }

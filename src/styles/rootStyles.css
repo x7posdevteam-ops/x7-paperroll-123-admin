@@ -1,0 +1,34 @@
+:root {
+  /* Colors variables */
+  --auth-background: #f1ece4;
+  --logo: #d51f2c;
+  --title: #d51f2c;
+  --sub-title: #222;
+  --link-text: #d51f2c;
+  --button-background: #d51f2c;
+  --button-text: #fff;
+  --input-background: #fff;
+  --input-border: #ccc;
+  --success: green;
+  --error: red;
+  --activity-indicator: #d51f2c;
+
+  /* Font variables */
+  
+  --font-poppins: 'Poppins, sans-serif';
+  --font-size-xs: 10px;
+  --font-size-sm: 12px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 28px;
+  --font-size-5xl: 32px;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-style-normal: normal;
+  --font-style-italic: italic;
+}

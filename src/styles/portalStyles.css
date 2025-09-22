@@ -1,0 +1,132 @@
+/* import { Dimensions, Platform, StyleSheet } from "react-native";
+import { FontFamily } from "../constants/fonts";
+import { colors } from "./authColors";
+
+const screenWidth = Dimensions.get('window').width;
+const INPUT_WIDTH = Platform.OS === 'web'
+  ? '100%'
+  : Math.min(350, screenWidth * 0.7); */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: var(--auth-background);
+}
+
+.logoImage {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 16px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: var(--logo);
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 16px;
+  color: var(--title);
+}
+
+.subtitle {
+  font-size: 18px;
+  /* margin-bottom: 16px; */
+  text-align: center;
+  color: var(--sub-title);
+  font-weight: 500;
+}
+.tabSubtitle {
+  font-size: 16px;
+  margin-bottom: 16px;
+  text-align: center;
+  color: var(--sub-title);
+  font-weight: 500;
+  font-style: italic;
+}
+.input {
+  width: INPUT_WIDTH;
+  height: 40px;
+  border-color: var(--input-border);
+  border-width: 1px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 12px;
+  background-color: var(--input-background);
+  font-family: var(--font-family-regular);
+  font-size: 16px;
+}
+.error {
+  color: var(--error);
+  margin-bottom: 16px;
+  text-align: center;
+}
+.success {
+  color: var(--success);
+  text-align: center;
+  margin-bottom: 16px;
+}
+.logoutButton {
+  width: 100px;
+  height: 40px;
+  background-color: var(--button-background);
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  padding: 8px;
+}
+.button {
+  width: 50%;
+  height: 40px;
+  background-color: var(--button-background);
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  padding: 8px;
+}
+.button {
+  width: 50%;
+  height: 40px;
+  background-color: var(--button-background);
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  padding: 8px;
+}
+.buttonText {
+  color: var(--button-text);
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+.link {
+  margin-top: 16px;
+  align-items: center;
+}
+.linkText {
+  color: var(--link-text);
+  text-decoration-line: underline;
+}
+.tabContent {
+  width: 90%;
+  align-self: center;
+  justify-content: flex-start;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+

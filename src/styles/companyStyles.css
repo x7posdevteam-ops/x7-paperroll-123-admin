@@ -1,0 +1,65 @@
+.cs-detailRowContainer {
+  display: flex;
+  flex-direction: row;
+  max-width: 1024px;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.cs-detailColumnContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  justify-content: flex-start;
+  max-height: calc(100vh - 280px);
+  overflow-y: auto;
+}
+.cd-detailRowContainer {
+  display: flex;
+  width: 50%;
+  flex-direction: row;
+  max-width: 1024px;
+  gap: 4px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.cd-detailColumnContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  max-height: calc(100vh - 280px);
+  overflow-y: auto;
+}
+.cs-container {
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+  background-color: #f1ece4;
+  align-items: center;
+  width: 100%;
+}
+.cs-input {
+  width: 100%;
+  max-width: 400px;
+  min-width: 280px;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 4px;
+  font-size: 16px;
+  border: none;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+  font-family: var(--font-family-regular);
+  align-self: center;
+}
+.cs-dataCell-5 { width: 10%; min-width: 5%; }
+.cs-dataCell-10 { width: 15%; min-width: 10%; }
+.cs-dataCell-15 { width: 20%; min-width: 15%; }
+.cs-dataCell-20 { width: 25%; min-width: 20%; }
+.cs-dataCell-25 { width: 30%; min-width: 25%; }
+.cs-dataCell-30 { width: 35%; min-width: 30%; }
+.cs-dataCell-35 { width: 40%; min-width: 35%; }
+.cs-dataCell-40 { width: 45%; min-width: 40%; }
+.cs-dataCell-45 { width: 50%; min-width: 45%; }
+.cs-dataCell-50 { width: 55%; min-width: 50%; }
+.cs-dataCell-55 { width: 60%; min-width: 55%; }
